@@ -1,0 +1,24 @@
+.footer {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background-color: rgb(137, 130, 130);
+  width: 100%;
+  padding: 20px;
+}
+
+.footer h2 {
+  color: white;
+  text-align: center;
+}
+
+.footer-links{
+  display: flex;
+  align-items: center;
+  padding-bottom: 20px;
+}
+
+.footer-links a {
+  font-size: 50px;
+  color: black;
+}

@@ -1,0 +1,49 @@
+.banner {
+  background-image: url(https://images.unsplash.com/photo-1538481199705-c710c4e965fc?q=80&w=1265&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+}
+
+.banner h1 {
+  display: block;
+  color: white;
+  font-weight: bold;
+  font-size: 2em;
+  text-shadow:
+  -1px -1px 0 #000,
+  1px -1px 0 #000,
+  -1px  1px 0 #000,
+  1px  1px 0 #000;
+
+}
+
+.banner p {
+  color: white;
+  text-shadow:
+  -1px -1px 0 #000,
+  1px -1px 0 #000,
+  -1px  1px 0 #000,
+  1px  1px 0 #000;
+  padding-bottom: 20px;
+}
+
+.banner a {
+  color: white;
+  background: cadetblue;
+  border-radius: 5px;
+  font-weight: 900;
+  opacity: 0.7;
+  padding: 15px 25px;
+  text-decoration: none;
+}
+
+.banner a:hover {
+  opacity: 1;
+  transition: 0.3s ease;
+}
+
+.banner-container {
+  padding-left: 50px;
+}

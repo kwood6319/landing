@@ -1,0 +1,53 @@
+.game-cards{
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: 20px;
+  row-gap: 20px;
+  padding-bottom: 20px;
+}
+
+.game-card {
+  width: 20%;
+  position: relative;
+}
+
+.game-card img {
+  height: 175.288px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.game-card-wide {
+  width: 40%;
+  position: relative;
+}
+
+.game-card-wide img {
+  width: 100%;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.game-card a, .game-card-wide a {
+  color: black;
+  font-size: 30px;
+  position: absolute;
+  bottom: -15px;
+  right: 0px;
+  z-index: 1;
+  text-shadow:
+  -1px -1px 0 white,
+  1px -1px 0 white,
+  -1px  1px 0 white,
+  1px  1px 0 white;
+}
+
+.game-card a:hover, .game-card-wide a:hover {
+  opacity: 0.8;
+}
+
+.game-card h2, .game-card-wide h2 {
+  text-align: center;
+  margin: 0;
+}
