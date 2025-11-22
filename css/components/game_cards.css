@@ -23,6 +23,7 @@
 }
 
 .game-card-wide img {
+  height: 175.288px;
   width: 100%;
   position: relative;
   background-size: cover;
@@ -50,4 +51,5 @@
 .game-card h2, .game-card-wide h2 {
   text-align: center;
   margin: 0;
+  font-size: 2vw;
 }
